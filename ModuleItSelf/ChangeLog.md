@@ -8,6 +8,9 @@
 
 ## *『更新日志』*
 - ### ［Version26→27］
+［P2］
+    
+    优化    E_ColorOS_Horae里，在不影响屏蔽效果的前提下，不再停止horae服务、修改horae系统属性值，并移除相关代码、ConfigTable里的相应接口、action.sh里的相关功能
 ［P1］
 
     修复    Y_MediaTeK_Misc里，将对perf_ioctl的挂载从post-fs-data.sh移动到service.sh，以免可能的开机后黑屏
